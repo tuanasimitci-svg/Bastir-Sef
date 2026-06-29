@@ -1,0 +1,1 @@
+"""Mutfak yarışı oyunu paketi."""

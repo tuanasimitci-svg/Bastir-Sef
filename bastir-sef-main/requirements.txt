@@ -1,0 +1,5 @@
+pygame-ce>=2.5
+pygbag>=0.9
+# Seviye sonu surpriz aciklama videolari icin (masaustu). Kurulu degilse
+# video sessizce atlanir; oyun yine calisir. Python 3.10-3.13 onerilir.
+ffpyplayer>=4.5
